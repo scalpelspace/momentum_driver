@@ -19,6 +19,7 @@
   * [v0.4.0 (2026-07-06)](#v040--2026-07-06-)
   * [v0.4.1 (2026-07-09)](#v041--2026-07-09-)
   * [v0.4.2 (2026-07-10)](#v042--2026-07-10-)
+  * [v0.5.0 (2026-09-01)](#v050--2026-09-01-)
 <!-- TOC -->
 
 </details>
@@ -116,3 +117,10 @@
 
 - Update `can_driver` to tagged version v0.5.0.
 - Add `.gitattributes`.
+
+---
+
+## [v0.5.0 (2026-09-01)](https://github.com/scalpelspace/momentum_driver/releases/tag/v0.5.0)
+
+- Update `can_driver` to tagged version v0.6.0.
+- Minor cleanup for `README.md`.
