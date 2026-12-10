@@ -10,14 +10,14 @@ Low level communication drivers for the Momentum sensor board running the [
 
 <!-- TOC -->
 * [momentum_driver](#momentum_driver)
-  * [1 Overview](#1-overview)
-  * [2 CAN Bus Drivers](#2-can-bus-drivers)
-  * [3 CAN Bus Messages](#3-can-bus-messages)
-    * [3.1 Message Table](#31-message-table)
-    * [3.2 Additional Notes](#32-additional-notes)
-  * [4 SPI Drivers](#4-spi-drivers)
-    * [4.1 Frame Format](#41-frame-format)
-    * [4.2 Frame Types](#42-frame-types)
+    * [1 Overview](#1-overview)
+    * [2 CAN Bus Drivers](#2-can-bus-drivers)
+    * [3 CAN Bus Messages](#3-can-bus-messages)
+        * [3.1 Message Table](#31-message-table)
+        * [3.2 Additional Notes](#32-additional-notes)
+    * [4 SPI Drivers](#4-spi-drivers)
+        * [4.1 Frame Format](#41-frame-format)
+        * [4.2 Frame Types](#42-frame-types)
 <!-- TOC -->
 
 </details>
